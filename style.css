@@ -1,0 +1,245 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+.calculator {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+  max-width: 450px;
+  width: 100%;
+  transition: background-color 0.3s;
+}
+
+body.dark .calculator {
+  background-color: #2e2e2e;
+}
+
+/* Mode Switch */
+.mode-switch {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.mode-btn {
+  padding: 8px 12px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #0a8f08;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.mode-btn:hover {
+  background-color: #0dba0d;
+}
+
+/* Display */
+.display input {
+  width: 100%;
+  font-size: 2rem;
+  padding: 12px;
+  text-align: right;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark .display input {
+  background-color: #444;
+  color: #fff;
+  border: 1px solid #666;
+}
+
+/* Buttons */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 18px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+button:hover {
+  filter: brightness(90%);
+}
+
+.operator {
+  background-color: #f0a500;
+  color: #fff;
+}
+
+.equals {
+  background-color: #0a8f08;
+  color: #fff;
+  grid-row: span 2;
+}
+
+.clear, .delete {
+  background-color: #d9534f;
+  color: #fff;
+}
+
+.number {
+  background-color: #e0e0e0;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+body.dark .operator { background-color: #ffb347; }
+body.dark .equals { background-color: #4caf50; }
+body.dark .clear, body.dark .delete { background-color: #f44336; }
+body.dark .number { background-color: #555; color: #fff; }
+
+/* History */
+.history {
+  margin-top: 15px;
+}
+
+.history h3 {
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.history ul {
+  list-style: none;
+  padding-left: 0;
+  max-height: 120px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  background-color: #fafafa;
+  transition: background-color 0.3s;
+}
+
+body.dark .history ul {
+  background-color: #3a3a3a;
+  border: 1px solid #555;
+}
+
+.history li {
+  margin-bottom: 5px;
+}
+
+/* Unit & Currency Converter */
+.unit-converter,
+.currency-converter,
+.graphing {
+  margin-top: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+.unit-converter input,
+.currency-converter input,
+.graphing input,
+.unit-converter select,
+.currency-converter select {
+  padding: 8px;
+  margin-right: 5px;
+  margin-bottom: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.unit-converter button,
+.currency-converter button,
+.graphing button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0a8f08;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.unit-converter button:hover,
+.currency-converter button:hover,
+.graphing button:hover {
+  background-color: #4caf50;
+}
+
+/* Graph Canvas */
+#graph-canvas {
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+}
+
+body.dark #graph-canvas {
+  background-color: #2e2e2e;
+}
+
+/* Theme Toggle */
+#theme-toggle {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: #0a8f08;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#theme-toggle:hover {
+  background-color: #4caf50;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .buttons {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+
+  button {
+    padding: 14px;
+    font-size: 1rem;
+  }
+}
+.calculator-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #0a8f08; /* Green color for a modern look */
+  transition: color 0.3s;
+}
+
+body.dark .calculator-title {
+  color: #4caf50; /* Slightly lighter green for dark mode */
+}

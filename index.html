@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Portfolio Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+ 
+  <div class="calculator">
+    <!-- Mode Switch -->
+      <h1 class="calculator-title">Advanced Calculator</h1>
+    <div class="mode-switch">
+      <button class="mode-btn" data-mode="calc">Calculator</button>
+      <button class="mode-btn" data-mode="unit">Unit Converter</button>
+      <button class="mode-btn" data-mode="currency">Currency Converter</button>
+      <button class="mode-btn" data-mode="graph">Graphing</button>
+    </div>
+
+    <!-- Calculator Display -->
+    <div class="display">
+      <input type="text" id="input" disabled placeholder="0">
+    </div>
+
+    <!-- Calculator Buttons -->
+    <div class="buttons" id="calculator-buttons">
+      <button class="btn clear" id="clear">C</button>
+      <button class="btn delete" id="delete">DEL</button>
+      <button class="btn operator">/</button>
+      <button class="btn operator">*</button>
+
+      <button class="btn number">7</button>
+      <button class="btn number">8</button>
+      <button class="btn number">9</button>
+      <button class="btn operator">-</button>
+
+      <button class="btn number">4</button>
+      <button class="btn number">5</button>
+      <button class="btn number">6</button>
+      <button class="btn operator">+</button>
+
+      <button class="btn number">1</button>
+      <button class="btn number">2</button>
+      <button class="btn number">3</button>
+      <button class="btn equals" id="equals">=</button>
+
+      <button class="btn number zero">0</button>
+      <button class="btn number">.</button>
+    </div>
+
+    <!-- History Panel -->
+    <div class="history">
+      <h3>History</h3>
+      <ul id="history-list"></ul>
+    </div>
+
+    <!-- Unit Converter -->
+    <div class="unit-converter hidden">
+      <h3>Unit Converter</h3>
+      <input type="number" id="unit-input" placeholder="Value">
+      <select id="unit-from">
+        <option value="cm">cm</option>
+        <option value="m">m</option>
+        <option value="kg">kg</option>
+        <option value="lbs">lbs</option>
+      </select>
+      <select id="unit-to">
+        <option value="cm">cm</option>
+        <option value="m">m</option>
+        <option value="kg">kg</option>
+        <option value="lbs">lbs</option>
+      </select>
+      <button id="unit-convert-btn">Convert</button>
+      <p id="unit-result"></p>
+    </div>
+
+    <!-- Currency Converter -->
+    <div class="currency-converter hidden">
+      <h3>Currency Converter</h3>
+      <input type="number" id="currency-input" placeholder="Amount">
+      <select id="currency-from">
+        <option value="USD">USD</option>
+        <option value="ZAR">ZAR</option>
+        <option value="EUR">EUR</option>
+      </select>
+      <select id="currency-to">
+        <option value="USD">USD</option>
+        <option value="ZAR">ZAR</option>
+        <option value="EUR">EUR</option>
+      </select>
+      <button id="currency-convert-btn">Convert</button>
+      <p id="currency-result"></p>
+    </div>
+
+    <!-- Graphing -->
+    <div class="graphing hidden">
+      <h3>Graphing Mode</h3>
+      <input type="text" id="graph-input" placeholder="y = x^2 + 2x + 1">
+      <button id="graph-btn">Plot</button>
+      <canvas id="graph-canvas" width="400" height="300"></canvas>
+    </div>
+
+    <button id="theme-toggle">Toggle Dark/Light</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+# Advanced Portfolio Calculator
+
+An **all-in-one calculator web application** built with **HTML, CSS, and JavaScript**, designed for both 
+learning and portfolio showcase. It combines standard calculations, step-by-step solutions, unit & 
+currency conversion, and interactive graphing with perpendicular axes.
+
+---
+
+## Portfolio Project Description
+
+**Advanced Portfolio Calculator** – A full-featured, interactive web application built with **HTML, CSS, 
+and JavaScript**. This project demonstrates my skills in **frontend development**, **UI/UX design**, and 
+**algorithmic problem solving**.  
+
+**Key Highlights:**  
+- **Multi-mode functionality:** Standard calculator, unit converter, currency converter, and graphing 
+tool.  
+- **Step-by-step math mode:** Shows detailed calculation breakdowns, including parentheses and operator 
+precedence.  
+- **Interactive graphing:** Plots functions with perpendicular X and Y axes for clarity.  
+- **Responsive design:** Works on desktop and mobile, with dark/light mode toggle.  
+- **Portfolio-ready UI:** Modern, clean layout suitable for showcasing coding skills to recruiters.  
+
+**Technical Skills Demonstrated:**  
+- JavaScript logic and recursion for step-by-step evaluation  
+- DOM manipulation and event handling  
+- Chart.js integration for dynamic graphing  
+- Responsive and modern CSS styling  
+- Multi-mode state management and UI toggling  
+
+**Impact:**  
+This project highlights my ability to **create educational and interactive web applications**, making 
+complex functionality accessible and visually appealing. Ideal for demonstrating **problem-solving skills 
+and frontend expertise** in a portfolio.
+
+---
+
+## Features
+
+### 1. Calculator Mode
+- Standard arithmetic operations: `+`, `-`, `*`, `/`.
+- **Step-by-step calculation breakdown**, even with parentheses.
+- History panel showing **intermediate steps** and final results.
+- Dark/Light mode toggle.
+
+### 2. Unit Converter
+- Convert between common units: cm ↔ m, kg ↔ lbs.
+- Simple interface with input, "from" and "to" dropdowns.
+- Instant result display.
+
+### 3. Currency Converter
+- Convert between currencies (USD, ZAR, EUR).  
+- Uses **mocked exchange rates** (can be connected to a live API later).  
+- Instant result display.
+
+### 4. Graphing Mode
+- Plot functions of `x` (e.g., `y = x^2 + 2x + 1`).  
+- **Perpendicular axes** at X=0 and Y=0.  
+- Labeled axes and smooth line plots.  
+- History shows the plotted function.
+
+---
+
+## Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/yourusername/advanced-calculator.git
+2. **Open index.html in a web browser**
+3. **Optional: Use a local server for full functionality (e.g., Live Server in VS Code)**
+4. Usage
+1. Open the app in a browser.
+2. Select a mode using the mode buttons:
+  Calculator
+  Unit Converter
+  Currency Converter
+  Graphing
+3. Use the input fields and buttons to perform calculations or conversions.
+4. Toggle dark/light mode with the Theme Toggle button.
+5. For Graphing mode:
+  Enter a function like y = x^2 - 3*x + 2.
+  Click Plot to see the graph with perpendicular axes.
+
+## Technologies
+  HTML5: Structure and layout.
+  CSS3: Modern styling, responsive, dark/light mode.
+  JavaScript (ES6+): Logic, step-by-step math, converters, graphing.
+  Chart.js: Graph plotting library.
+
+## Project Structure
+advanced-calculator/
+│
+├─ index.html         # Main HTML file
+├─ style.css          # Styles for all modes
+├─ script.js          # JavaScript logic for calculator, converters, graphing
+└─ README.md          # Project documentation
+
+## Future Enhancements
+  Connect to a live currency API for real-time conversion rates.
+  Add more units for conversion.
+  Enable zoom & pan on graphs.
+  Add scientific functions: sin, cos, tan, log, etc.
+  Mobile-friendly improvements and accessibility features.
+
+## License
+This project is open source and free to use for learning and portfolio purposes.
+
+## Author
+Refilwe Nkuna
+Portfolio-ready project showcasing frontend skills, problem-solving, and interactive UI.
